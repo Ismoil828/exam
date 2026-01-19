@@ -1,0 +1,363 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul{
+display: flex;
+justify-content: space-around;
+align-items: center;
+color: #000000B5;
+}
+
+.men{
+ color: #003AAA;
+}
+
+.man{
+font-weight: 400;
+font-size: 20px;
+background-color: #003AAA;
+color: white;
+width: 107px;
+height: 44px;
+border-radius: 5px;
+padding: 10px;
+gap: 10px;
+}
+.salom{
+    display: flex; 
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #003AAA;
+}
+.xz{
+font-weight: 600;
+font-size: 40px;
+color: white;
+}
+
+.btn{
+background-color: white;
+color: #003AAA;
+width: 185px;
+height: 57px;
+display: flex;
+}
+.box{
+width: 434px;
+height: 252px;
+border-radius: 5px;
+border: 1px solid #003AAA;
+text-align: center;
+}
+
+.qirol{
+    margin-left: 180px;
+}
+
+.element{
+font-weight: 600;
+font-size: 24px;
+color: #003AAA;
+}
+
+.ism{
+font-weight: 400;
+font-size: 20px;
+text-align: center;
+color: #003AAACC;
+}
+
+.ism{
+font-weight: 500;
+font-size: 24px;
+color: #000000;
+}
+
+.box2{
+width: 252px;
+height: 200px;
+top: 117px;
+left: 40px;
+border-radius: 5px;
+border: 1px solid #003AAA;
+}
+
+.pens{
+ text-align: center;
+font-weight: 500;
+font-size: 24px;
+color: #000000;
+}
+
+.rel{
+    margin-left: 65px;
+}
+
+.view{
+font-weight: 500;
+font-size: 20px;
+color: #000000;
+}
+
+.box90{
+width: 316px;
+height: 370px;
+border: 2px solid #003AAA;
+align-items: center;
+margin-left: 10px;
+text-align: center;
+background-color: #003AAA21;
+}
+
+
+.css{
+font-weight: 500;
+font-size: 20px;
+line-height: 152%;
+letter-spacing: 0%;
+color: #000000;
+}
+
+.bg{
+    margin-left: 30px;
+}
+
+.bgg{
+    margin-left: 90px;
+    margin-top: -6px;
+}
+
+.bgs{
+    margin-left: 50px;
+    margin-top: -25px;
+}
+
+.bg1{
+    margin-left: 23px;
+    margin-top: -2px;
+}
+
+.added{
+width: 196px;
+height: 50px;
+top: 334px;
+left: 60px;
+border-radius: 5px;
+padding: 10px;
+gap: 10px;
+background-color: #003AAA;
+color: white;
+}
+
+.PAYMENT{
+font-weight: 500;
+font-size: 20px;
+line-height: 100%;
+color: #000000;
+}
+
+.bg2{
+margin-left: 45px;
+margin-top:25px;
+}
+
+.bg3{
+    margin-left: 70px;
+}
+
+.bg4{
+    margin-top: 11px;
+}
+
+.bg5{
+    margin-left: 50px;
+    margin-top: 35px;
+}
+
+.bg9{
+    margin-left: 60px;
+    margin-top: 10px;
+}
+
+.bgp{
+    margin-left: 70px;
+    margin-top: 5px;
+}
+
+.bgq{
+    margin-left: 90px;
+    margin-top: 11px;
+}
+
+.bgc{
+    margin-left: 40px;
+    margin-top: 5px;
+}
+
+.romashka{
+font-weight: 500;
+font-size: 24px;
+color: #000000;
+}
+
+.box67{
+width: 428px;
+height: 285px;
+border-radius: 5px;
+background-color: #003AAA;
+color: white;
+text-align: center;
+}
+
+
+
+
+.faced{
+width: 196px;
+height: 50px;
+top: 188px;
+left: 116px;
+opacity: 1;
+border-radius: 5px;
+padding: 10px;
+gap: 10px;
+background-color: white;
+color: #003AAA;
+border: 1px solid white;
+font-family: Montserrat;
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+line-height: 152%;
+letter-spacing: 0%;
+}
+
+.we{
+font-family: Montserrat;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 152%;
+letter-spacing: 0%;
+
+}
+
+.box68{
+width: 428px;
+height: 285px;
+left: 466px;
+opacity: 1;
+border-width: 1px;
+border-radius: 5px;
+color: #003AAA;
+border: 1px solid #003AAA;
+text-align: center;
+}
+
+.our{
+font-family: Montserrat;
+font-weight: 500;
+font-size: 24px;
+line-height: 152%;
+letter-spacing: 0%;
+color: #000000;
+}
+
+.box123{
+ width: 428px;
+height: 462px;
+opacity: 1;
+border-width: 1px;
+border-radius: 5px;
+border: 2px solid #003AAA;
+}
+
+.sd{
+font-weight: 600;
+font-size: 24px;
+line-height: 152%;
+letter-spacing: 0%;
+ color: #003AAA;
+}
+
+.wes{
+font-weight: 500;
+font-size: 16px;
+line-height: 152%;
+letter-spacing: 0%;
+color: #003AAAB0;
+}
+
+.fuck{
+margin-left: 52px;
+margin-top: 24px;
+font-weight: 500;
+font-size: 16px;
+color: #003AAA;
+}
+
+.client{
+font-weight: 500;
+font-size: 24px;
+color: #000000;
+}
+
+.bb{
+    margin-left: 120px;
+    margin-top: 80px;
+}
+
+.yasha{
+ margin-left: 100px;
+font-weight: 400;
+font-size: 16px;
+}
+
+.rumiku{
+width: 649px;
+height: 299px;
+border-width: 1px;
+border-radius: 10px;
+margin-left: 10px;
+border: 2px solid #003AAA;
+}
+
+.g{
+    margin-left: 10px;
+    margin-top: 5px;
+}
+
+.safe{
+font-weight: 500;
+font-size: 24px;
+color: #000000;
+}
+
+.dhaka{
+font-weight: 400;
+font-size: 16px;
+color: #000000;
+}
+
+.kuchuk{
+margin-left: 600px;
+margin-top: 50px; 
+font-weight: 500;
+font-size: 24px;
+color: #F5F5F5;
+}
+.it{
+font-weight: 500;
+font-size: 24px;
+color: #FFFFFF;
+}
+
+.ka{
+font-weight: 500;
+
+font-size: 24px;
+color: #FFFFFFC7;
+}
